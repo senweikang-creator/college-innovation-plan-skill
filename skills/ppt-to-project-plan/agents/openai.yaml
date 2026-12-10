@@ -1,0 +1,6 @@
+interface:
+  display_name: "中国大学生创新创业大赛项目计划书生成skill（根据现有ppt自动化生成标准项目计划书）"
+  short_description: "从PPT生成完整可编辑Word计划书，核对正文图表附录并保护限定返工"
+  default_prompt: "请使用 $ppt-to-project-plan，将我提供的PPT制作成完整可编辑Word项目计划书，并完成全篇渲染、自检和修正。"
+policy:
+  allow_implicit_invocation: true
